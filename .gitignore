@@ -9,8 +9,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # environment variables
-.env
-.env.*
 !.env.example
 
 # build output
@@ -22,7 +20,6 @@ build/
 Thumbs.db
 
 # editor files
-.vscode/
 .idea/
 
 # coverage
@@ -32,3 +29,4 @@ coverage/
 *.tgz
 *.pid
 *.seed
+config.bat
